@@ -2,7 +2,7 @@
 
 **A customizable browser extension for creating, managing, and displaying text overlays on webpages.**
 
-Nexa: Screen Text is an independently developed browser extension focused on providing a simple, flexible, and customizable text overlay experience.
+Nexa: Screen Text is a browser extension that allows you to add customizable text overlays to webpages. Create multiple text elements, move them freely, and personalize your experience.
 
 ---
 
@@ -17,16 +17,18 @@ Nexa: Screen Text is an independently developed browser extension focused on pro
 
 ---
 
-## 📦 Installation
+## 📥 Installation
 
-1. Download this repository.
-2. Extract the project folder if necessary.
-3. Open your browser's extension management page.
-4. Enable Developer Mode.
-5. Click **Load unpacked**.
-6. Select the Nexa folder containing `manifest.json`.
+1. Download the Nexa: Screen Text project folder.
+2. Open your browser's Extensions page.
+3. Enable **Developer Mode**.
+4. Click **Load unpacked** (Paketlenmemiş öğe yükle).
+5. Select the **Nexa Screen Text** folder containing `manifest.json`.
+6. Done! Nexa is now installed.
 
-Nexa should now be available in your browser.
+<text> </text>
+
+**Note:** Do not select the `icons` folder. Select the main Nexa folder.
 
 ---
 
@@ -128,7 +130,9 @@ Future updates may include:
 
 ## 📜 License
 
-See the [LICENSE](LICENSE) file for licensing information.
+Nexa: Screen Text is licensed under the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
 
 ---
 
