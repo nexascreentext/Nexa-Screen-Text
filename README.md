@@ -15,6 +15,16 @@ Nexa: Screen Text is a browser extension that allows you to add customizable tex
 - **Settings Menu:** Manage extension preferences.
 - **Easy Management:** Create, edit, and manage your text overlays easily.
 
+## 🔒 Security & VirusTotal
+
+Transparency and user safety are important to us.
+
+You can view the VirusTotal security analysis of Nexa: Screen Text using the link below:
+
+**[View Nexa: Screen Text on VirusTotal](https://www.virustotal.com/gui/file/0a4a633871121de6b69570d6980aff074463805f9bc97c8ca987e76167af7513?nocache=1)**
+
+VirusTotal analysis results may vary depending on detection engines and database updates.
+
 ## 📥 Installation
 
 1. Download or clone this repository.
