@@ -17,13 +17,15 @@ Nexa: Screen Text is a browser extension that allows you to add customizable tex
 
 ## 🔒 Security & VirusTotal
 
-Transparency and user safety are important to us.
+Nexa: Screen Text has been scanned with VirusTotal.
 
-You can view the VirusTotal security analysis of Nexa: Screen Text using the link below:
+<badge color="success">0/62 Detections</badge>
 
-**[View Nexa: Screen Text on VirusTotal](https://www.virustotal.com/gui/file/0a4a633871121de6b69570d6980aff074463805f9bc97c8ca987e76167af7513?nocache=1)**
+**No security vendors flagged this file as malicious at the time of the scan.**
 
-VirusTotal analysis results may vary depending on detection engines and database updates.
+[View Full VirusTotal Security Report](https://www.virustotal.com/gui/file/0a4a633871121de6b69570d6980aff074463805f9bc97c8ca987e76167af7513?nocache=1)
+
+*Note: VirusTotal results may change as security engines and databases are updated.*
 
 ## 📥 Installation
 
