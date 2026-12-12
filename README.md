@@ -54,6 +54,7 @@ Nexa Screen Text/
     └── icon128.png
 
 Nexa Screen Text.crx
+Nexa Screen Text.pem
 README.md
 LICENSE
 ```
