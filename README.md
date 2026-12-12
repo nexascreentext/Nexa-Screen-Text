@@ -15,26 +15,29 @@ Nexa: Screen Text is a browser extension that allows you to add customizable tex
 - **Settings Menu:** Manage extension preferences.
 - **Easy Management:** Create, edit, and manage your text overlays easily.
 
+## 📥 Download & Installation
+
+Download the official Nexa: Screen Text package directly from our GitHub repository.
+
+<badge color="success">Version 1.7.5</badge>
+
+**[⬇️ Download Nexa: Screen Text (.crx)](./Nexa%20Screen%20Text.crx)**
+
+After downloading, open the CRX file and follow your browser's installation instructions.
+
 ## 🔒 Security & VirusTotal
 
-Nexa: Screen Text has been scanned with VirusTotal.
+Transparency and user safety are important to us.
+
+Our packaged `.crx` file has been analyzed by VirusTotal.
 
 <badge color="success">0/62 Detections</badge>
 
-**No security vendors flagged this file as malicious at the time of the scan.**
+**No security vendors flagged the scanned file as malicious at the time of the scan.**
 
 [View Full VirusTotal Security Report](https://www.virustotal.com/gui/file/0a4a633871121de6b69570d6980aff074463805f9bc97c8ca987e76167af7513?nocache=1)
 
 *Note: VirusTotal results may change as security engines and databases are updated.*
-
-## 📥 Installation
-
-1. Download or clone this repository.
-2. Open your browser's Extensions page.
-3. Enable **Developer Mode**.
-4. Click **Load unpacked**.
-5. Select the main `Nexa Screen Text` folder containing `manifest.json`.
-6. You're ready to use Nexa!
 
 ## 📁 Project Structure
 
@@ -44,12 +47,15 @@ Nexa Screen Text/
 ├── manifest.json
 ├── content.js
 ├── styles.css
-│
 └── icons/
     ├── icon16.png
     ├── icon32.png
     ├── icon48.png
     └── icon128.png
+
+Nexa Screen Text.crx
+README.md
+LICENSE
 ```
 
 ## 🐛 Bug Reports
