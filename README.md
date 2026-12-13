@@ -52,6 +52,7 @@ Nexa Screen Text/
     ├── icon32.png
     ├── icon48.png
     └── icon128.png
+    └── icon256.png
 
 Nexa Screen Text.crx
 Nexa Screen Text.pem
