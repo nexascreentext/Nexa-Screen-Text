@@ -51,11 +51,10 @@ Nexa Screen Text/
     ├── icon16.png
     ├── icon32.png
     ├── icon48.png
-    └── icon128.png
+    ├── icon128.png
     └── icon256.png
 
 Nexa Screen Text.crx
-Nexa Screen Text.pem
 README.md
 LICENSE
 ```
