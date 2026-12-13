@@ -1,6 +1,6 @@
 # 💜 Nexa: Screen Text
 
-**Version: 1.7.5**
+**Version: 1.8.0**
 
 **A customizable browser extension for creating, managing, and displaying text overlays on webpages.**
 
@@ -19,7 +19,7 @@ Nexa: Screen Text is a browser extension that allows you to add customizable tex
 
 Download the official Nexa: Screen Text package directly from our GitHub repository.
 
-<badge color="success">Version 1.7.5</badge>
+<badge color="success">Version 1.8.0</badge>
 
 **[⬇️ Download Nexa: Screen Text (.crx)](./Nexa%20Screen%20Text.crx)**
 
@@ -127,7 +127,7 @@ Thank you for using Nexa: Screen Text and supporting its development!
 
 **Official Contact:** nexascreentext@gmail.com
 
-**Current Version:** 1.7.5
+**Current Version:** 1.8.0
 
 ---
 
